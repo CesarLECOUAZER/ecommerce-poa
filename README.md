@@ -6,6 +6,15 @@ L'objectif de ce projet est de voir une implémentation basique d'un site d'e-co
 
 [Lien de l'article](https://people.cs.pitt.edu/~chang/231/y20/ZhuBG.pdf)
 
+## Utilisation
+Lancement de l'orchestrateur
+-> Met en lien les différents microservices à l'aide d'une API ou Kafka/RabbitMQ
+```
+./start_servers.sh
+```
+
+-> Les applications communiquent à travers l'instance Kafka créée (serveur central). 
+Le JavaBean Spring Cloud permet de simplifier la création de canaux entre les applications ( @StreamListener("nom") )
 
 ## Pre-requisites
 
