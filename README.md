@@ -1,12 +1,11 @@
-## Problem
+# Projet POA : Application e-commerce microservices
+Tiré du projet [Github suivant](https://github.com/benwilcock/spring-cloud-stream-demo)
 
-You just want to write logic for your event driven application, but the boilerplate messaging code keeps getting in the way and it's costing you time.  Connecting your apps to messaging servers is cumbersome and you need to work with multiple messaging technologies in your organisation depending on which team you're working in.
+## Objectif
+L'objectif de ce projet est de voir une implémentation basique d'un site d'e-commerce sous Spring, à l'instar de la solution proposée dans l'article traitant l'entreprise otto.de pour son propre site.
 
-## Solution
+[Lien de l'article](https://people.cs.pitt.edu/~chang/231/y20/ZhuBG.pdf)
 
-Spring Cloud Stream takes care of the complicated boilerplate code for you, leaving you free to create nice clean business logic which anyone can maintain.  Spring Cloud Stream seamlessly unifies many different messaging protocols behind one easy to use API and it smoothes away any subtle differences in approach or features (like partitioning or exchanges for example) so that you can concentrate on building event-driven solutions that "just work".
-
-For the rest of this recipe [see the website here][recipe].
 
 ## Pre-requisites
 
